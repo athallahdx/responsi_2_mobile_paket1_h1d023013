@@ -50,7 +50,7 @@ Aplikasi ini menggunakan **Flutter** untuk frontend mobile dan **Laravel API** d
 - **Shared Preferences** - Local storage untuk token
 
 ### Backend
-- **Laravel 11** - PHP Framework
+- **Laravel 12** - PHP Framework
 - **Laravel Sanctum** - API Authentication
 - **MySQL** - Database
 - **RESTful API** - Architecture
